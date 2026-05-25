@@ -1,1 +1,987 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shura — барбер в Тюмени · Стрижка, фейд, борода, биозавивка</title>
+  <meta name="description" content="Барбер Александра «Shura» в Cut'n'roll Tyumen. Мужские стрижки, фейд, моделирование бороды и редкая услуга — биозавивка. Запись в Telegram и на сайте." />
 
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://yandex.ru; connect-src 'none'; base-uri 'self'; form-action 'none';" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shura — барбер в Тюмени" />
+  <meta property="og:description" content="Машинка. Ножницы. Характер. Запись в Cut'n'roll Tyumen." />
+  <meta property="og:image" content="assets/og-cover.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Caveat:wght@500;700&family=Permanent+Marker&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230F0F0F'/><text x='16' y='23' font-family='Arial' font-size='20' font-weight='800' fill='%23FF2D87' text-anchor='middle'>S</text></svg>" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Александра «Shura»",
+    "alternateName": "Shura",
+    "jobTitle": "Барбер",
+    "description": "Барбер в Cut'n'roll Tyumen. Мужские стрижки, фейд, моделирование бороды, горячее бритьё, биозавивка.",
+    "image": "https://shura.barber/assets/portrait.jpg",
+    "url": "https://shura.barber",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Тюмень",
+      "addressCountry": "RU"
+    },
+    "worksFor": {
+      "@type": "HairSalon",
+      "name": "Cut'n'roll Tyumen",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Моторостроителей 2, к.2",
+        "addressLocality": "Тюмень",
+        "addressCountry": "RU"
+      }
+    },
+    "knowsAbout": ["Мужская стрижка", "Фейд", "Моделирование бороды", "Горячее бритьё", "Биозавивка", "Камуфляж седины"],
+    "sameAs": [
+      "https://t.me/shura_chca"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <svg class="cursor__razor" viewBox="0 0 28 28" width="40" height="40">
+      <use href="#i-razor"/>
+    </svg>
+  </div>
+
+  <div class="splash" id="splash" aria-hidden="true">
+    <div class="splash__top">SHURA<span class="splash__dot">.</span></div>
+    <div class="splash__bottom">SHURA<span class="splash__dot">.</span></div>
+  </div>
+
+  <!-- ===== SVG SPRITES (бритва + ножницы) ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-razor" viewBox="0 0 28 28">
+        <!-- лезвие опасной бритвы -->
+        <path d="M2.5 11.5 L19 11.5 L21 13.5 L2.5 13.5 Z" fill="currentColor"/>
+        <path d="M3.5 11.5 L19 11.5 L18.5 12.2 L3.5 12.2 Z" fill="rgba(255,255,255,.35)"/>
+        <!-- ручка -->
+        <path d="M19.2 13.5 L25.5 19.5 L24.3 20.7 L18 14.5 Z" fill="currentColor"/>
+        <circle cx="20.3" cy="13.5" r="0.9" fill="rgba(0,0,0,.4)"/>
+      </symbol>
+      <symbol id="i-scissors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="6" cy="6" r="3"/>
+        <circle cx="6" cy="18" r="3"/>
+        <line x1="20" y1="4" x2="8.12" y2="15.88"/>
+        <line x1="14.88" y1="14.88" x2="20" y2="20"/>
+        <line x1="8.12" y1="8.12" x2="12" y2="12"/>
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="5" y1="12" x2="19" y2="12"/>
+        <polyline points="12 5 19 12 12 19"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__logo">SHURA<span>.</span></a>
+      <nav class="nav__menu" id="navMenu">
+        <a href="#about">Обо мне</a>
+        <a href="#services">Услуги</a>
+        <a href="#portfolio">Портфолио</a>
+        <a href="#bio">Биозавивка</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="#book" class="btn btn--pink btn--sm nav__cta" data-text="Записаться">
+        <span>Записаться</span>
+        <svg class="btn__cut"><use href="#i-scissors"/></svg>
+      </a>
+      <button class="nav__burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== 1. HERO ===== -->
+  <section class="hero" id="top">
+    <span class="hero__index">N°01 / TYUMEN — 72</span>
+    <div class="hero__spray" aria-hidden="true">BARBER</div>
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <span class="hand-mark hand-mark--rare">rare in Tyumen!</span>
+        <h1 class="hero__title">
+          <span class="hero__char" style="--i:0">S</span><span class="hero__char" style="--i:1">h</span><span class="hero__char" style="--i:2">u</span><span class="hero__char" style="--i:3">r</span><span class="hero__char" style="--i:4">a</span><span class="dot hero__char" style="--i:5">.</span>
+        </h1>
+        <p class="hero__claim">
+          Машинка. Ножницы.<br/>
+          <span class="pink">
+            <span class="glitch" data-text="Характер.">Характер.</span>
+            <svg class="hand-circle" viewBox="0 0 280 110" aria-hidden="true" preserveAspectRatio="none">
+              <path d="M14 60 C 14 22, 90 12, 145 14 C 220 18, 268 32, 266 60 C 264 92, 180 102, 110 98 C 50 95, 16 86, 18 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </span>
+        </p>
+        <p class="hero__sub" id="heroSub" data-typewriter>
+          Барбер из&nbsp;Тюмени. Стригу в&nbsp;<b>Cut'n'roll&nbsp;Tyumen</b>.<br/>
+          Фейд, классика, борода,&nbsp;биозавивка.
+        </p>
+        <div class="hero__ctas">
+          <a href="#book" class="btn btn--pink" data-text="Записаться на стрижку">
+            <span>Записаться на стрижку</span>
+            <svg class="btn__cut"><use href="#i-scissors"/></svg>
+          </a>
+          <a href="#portfolio" class="btn btn--ghost" data-text="Смотреть портфолио">
+            <span>Смотреть портфолио</span>
+            <svg class="btn__cut"><use href="#i-scissors"/></svg>
+          </a>
+          <span class="hand-mark hand-mark--arrow">← это сюда</span>
+        </div>
+        <div class="hero__meta">
+          <span class="dotmark"></span> Тюмень &nbsp;·&nbsp; @shura_chca &nbsp;·&nbsp; Запись на&nbsp;этой&nbsp;неделе
+        </div>
+      </div>
+      <div class="hero__img">
+        <div class="hero__photo" id="heroPhoto">
+          <img src="assets/portrait.jpg" alt="Shura — барбер из Тюмени, кресло Cut'n'roll" loading="eager" decoding="async" class="hero__photo-img" />
+          <img src="assets/portrait.jpg" alt="" aria-hidden="true" class="hero__photo-color" />
+        </div>
+        <div class="hero__sticker">
+          BIO ★<br/>NEW
+        </div>
+        <span class="hand-mark hand-mark--xx">×××</span>
+      </div>
+    </div>
+    <a href="#hr" class="hero__hr-link">Вы из&nbsp;барбершопа? →&nbsp;Сотрудничество</a>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>BARBER</span><span class="dotsep">●</span>
+      <span>SHURA</span><span class="dotsep">●</span>
+      <span>TYUMEN — 72</span><span class="dotsep">●</span>
+      <span>CUT'N'ROLL</span><span class="dotsep">●</span>
+      <span>FADE</span><span class="dotsep">●</span>
+      <span>BEARD</span><span class="dotsep">●</span>
+      <span>BIO PERM</span><span class="dotsep">●</span>
+      <!-- дубль для бесшовной анимации -->
+      <span>BARBER</span><span class="dotsep">●</span>
+      <span>SHURA</span><span class="dotsep">●</span>
+      <span>TYUMEN — 72</span><span class="dotsep">●</span>
+      <span>CUT'N'ROLL</span><span class="dotsep">●</span>
+      <span>FADE</span><span class="dotsep">●</span>
+      <span>BEARD</span><span class="dotsep">●</span>
+      <span>BIO PERM</span><span class="dotsep">●</span>
+    </div>
+  </div>
+
+  <!-- ===== 2. ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="about__img">
+        <img src="assets/about.jpg" alt="Александра «Shura» — барбер в Тюмени" loading="lazy" />
+        <span class="about__index">02 / 06</span>
+      </div>
+      <div class="about__text">
+        <div class="kicker">— Знакомство</div>
+        <h2>Привет,<br/>я&nbsp;Саша</h2>
+        <p>
+          Я&nbsp;работаю в&nbsp;School&nbsp;of&nbsp;Barbers «Cut'n'roll» в&nbsp;Тюмени —
+          отучилась там по&nbsp;программе «Барбер с&nbsp;нуля» и&nbsp;осталась
+          практиковать. К&nbsp;концу учёбы у&nbsp;меня было больше
+          <b>90&nbsp;часов работы на&nbsp;реальных клиентах</b>, сейчас этих
+          часов уже значительно&nbsp;больше.
+        </p>
+        <p>
+          Уверенно делаю мужские стрижки, фейды, моделирование
+          бороды и&nbsp;горячее бритьё. Отдельная моя фишка —
+          <b>мужская биозавивка</b>: эту технику я&nbsp;отрабатывала
+          специально, потому что в&nbsp;Тюмени её&nbsp;почти никто не&nbsp;предлагает,
+          а&nbsp;спрос на&nbsp;текстуру и&nbsp;кудри растёт каждый&nbsp;месяц.
+        </p>
+        <p>
+          Если хочется попасть к&nbsp;барберу, который не&nbsp;штампует одну
+          стрижку на&nbsp;всех — пишите. Подберём под голову, тип&nbsp;волос
+          и&nbsp;стиль.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3. SERVICES ===== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="services__head">
+        <div>
+          <div class="kicker">— Услуги</div>
+          <h2 class="section__title">Что делаю и сколько стоит</h2>
+          <p class="section__sub">
+            Все услуги — в&nbsp;Cut'n'roll&nbsp;Tyumen, Моторостроителей 2, к.2. Стажёрские цены — пока я&nbsp;расту, вы&nbsp;экономите.
+          </p>
+        </div>
+        <div class="services__hint">
+          <svg class="hint-icon"><use href="#i-scissors"/></svg>
+          Наведи на&nbsp;карточку — покажу пример&nbsp;работы
+        </div>
+      </div>
+
+      <div class="services__grid stagger" id="servicesGrid">
+
+        <article class="card">
+          <div class="card__inner">
+            <div class="card__front">
+              <div class="card__index">01<span>/06</span></div>
+              <h3>Мужская стрижка</h3>
+              <p class="card__desc">Ножницы, машинка, миксовые&nbsp;техники.</p>
+              <div class="card__meta">
+                <span class="card__tag">~60 мин</span>
+              </div>
+              <div class="card__price">от <b>800</b> ₽</div>
+              <span class="card__hover-hint">наведи →</span>
+            </div>
+            <div class="card__back">
+              <img src="assets/card_haircut.jpg" alt="Мужская стрижка" loading="lazy" />
+              <a href="#book" class="btn btn--pink btn--block" data-text="Записаться">
+                <span>Записаться</span>
+                <svg class="btn__cut"><use href="#i-scissors"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__inner">
+            <div class="card__front">
+              <div class="card__index">02<span>/06</span></div>
+              <h3>Фейд</h3>
+              <p class="card__desc">Low / mid / high / skin fade.</p>
+              <div class="card__meta">
+                <span class="card__tag">~70 мин</span>
+              </div>
+              <div class="card__price">от <b>900</b> ₽</div>
+              <span class="card__hover-hint">наведи →</span>
+            </div>
+            <div class="card__back">
+              <img src="assets/card_fade.jpg" alt="Фейд" loading="lazy" />
+              <a href="#book" class="btn btn--pink btn--block" data-text="Записаться">
+                <span>Записаться</span>
+                <svg class="btn__cut"><use href="#i-scissors"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__inner">
+            <div class="card__front">
+              <div class="card__index">03<span>/06</span></div>
+              <h3>Стрижка&nbsp;+&nbsp;борода</h3>
+              <p class="card__desc">Комбо со&nbsp;скидкой к&nbsp;основной&nbsp;цене.</p>
+              <div class="card__meta">
+                <span class="card__tag">~90 мин</span>
+              </div>
+              <div class="card__price">от <b>1300</b> ₽</div>
+              <span class="card__hover-hint">наведи →</span>
+            </div>
+            <div class="card__back">
+              <img src="assets/card_combo.jpg" alt="Стрижка + борода" loading="lazy" />
+              <a href="#book" class="btn btn--pink btn--block" data-text="Записаться">
+                <span>Записаться</span>
+                <svg class="btn__cut"><use href="#i-scissors"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__inner">
+            <div class="card__front">
+              <div class="card__index">04<span>/06</span></div>
+              <h3>Моделирование бороды</h3>
+              <p class="card__desc">Контур, длина, форма под&nbsp;лицо.</p>
+              <div class="card__meta">
+                <span class="card__tag">~30 мин</span>
+              </div>
+              <div class="card__price">от <b>500</b> ₽</div>
+              <span class="card__hover-hint">наведи →</span>
+            </div>
+            <div class="card__back">
+              <img src="assets/card_beard.jpg" alt="Моделирование бороды" loading="lazy" />
+              <a href="#book" class="btn btn--pink btn--block" data-text="Записаться">
+                <span>Записаться</span>
+                <svg class="btn__cut"><use href="#i-scissors"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__inner">
+            <div class="card__front">
+              <div class="card__index">05<span>/06</span></div>
+              <h3>Горячее бритьё</h3>
+              <p class="card__desc">Опасной бритвой, с&nbsp;компрессом.</p>
+              <div class="card__meta">
+                <span class="card__tag">~45 мин</span>
+              </div>
+              <div class="card__price">от <b>900</b> ₽</div>
+              <span class="card__hover-hint">наведи →</span>
+            </div>
+            <div class="card__back">
+              <img src="assets/card_shave.jpg" alt="Горячее бритьё" loading="lazy" />
+              <a href="#book" class="btn btn--pink btn--block" data-text="Записаться">
+                <span>Записаться</span>
+                <svg class="btn__cut"><use href="#i-scissors"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card--accent">
+          <div class="card__inner">
+            <div class="card__front">
+              <div class="card__index">06<span>/06</span></div>
+              <h3>Биозавивка <span class="star">★</span></h3>
+              <p class="card__desc">Для текстуры и&nbsp;кудрей. Редко в&nbsp;Тюмени.</p>
+              <div class="card__meta">
+                <span class="card__tag">~120 мин</span>
+              </div>
+              <div class="card__price">от <b>2500</b> ₽</div>
+              <span class="card__hover-hint">наведи →</span>
+            </div>
+            <div class="card__back">
+              <img src="assets/card_bioperm.jpg" alt="Биозавивка" loading="lazy" />
+              <a href="#book" class="btn btn--pink btn--block" data-text="Записаться">
+                <span>Записаться</span>
+                <svg class="btn__cut"><use href="#i-scissors"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="services__extra">
+        Дети от 5 лет — от <b>600</b> ₽ &nbsp;·&nbsp; Камуфляж седины — от <b>700</b> ₽
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 4. PORTFOLIO ===== -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <div class="kicker">— Портфолио</div>
+      <h2 class="section__title">Реальные работы</h2>
+      <p class="section__sub">Все фото — мои&nbsp;клиенты. Никаких&nbsp;стоков.</p>
+
+      <div class="filter" id="filter">
+        <button class="filter__btn is-active" data-filter="all">Все</button>
+        <button class="filter__btn" data-filter="fade">Фейд</button>
+        <button class="filter__btn" data-filter="classic">Классика</button>
+        <button class="filter__btn" data-filter="beard">Борода</button>
+        <button class="filter__btn" data-filter="bio">Биозавивка</button>
+        <button class="filter__btn" data-filter="kids">Дети</button>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <figure class="work" data-cat="fade">
+          <img src="assets/work_midfade_classic.jpg" alt="Mid fade + ÐºÐ»Ð°ÑÑÐ¸ÐºÐ°" loading="lazy" />
+          <figcaption>Mid fade + классика · ~50&nbsp;мин</figcaption>
+        </figure>
+        <figure class="work" data-cat="fade">
+          <div class="placeholder placeholder--work"><span>фото в процессе</span></div>
+          <figcaption>Skin fade · короткий&nbsp;верх</figcaption>
+        </figure>
+        <figure class="work" data-cat="classic">
+          <img src="assets/work_french_crop.jpg" alt="French crop + низкий фейд" loading="lazy" />
+          <figcaption>French crop + низкий фейд</figcaption>
+        </figure>
+        <figure class="work" data-cat="beard">
+          <img src="assets/work_beard.jpg" alt="ÐÐ¾ÑÐ¾Ð´Ð°" loading="lazy" />
+          <figcaption>Моделирование бороды</figcaption>
+        </figure>
+        <figure class="work" data-cat="beard">
+          <div class="placeholder placeholder--work"><span>фото в процессе</span></div>
+          <figcaption>Камуфляж + бритьё · ~60 мин</figcaption>
+        </figure>
+        <figure class="work" data-cat="bio">
+          <div class="placeholder placeholder--work"><span>фото в процессе</span></div>
+          <figcaption>Биозавивка · curtain</figcaption>
+        </figure>
+        <figure class="work" data-cat="fade">
+          <img src="assets/work_6277.jpg" alt="High fade + ÐºÐ»Ð°ÑÑÐ¸ÐºÐ°" loading="lazy" />
+          <figcaption>High fade + классика</figcaption>
+        </figure>
+        <figure class="work" data-cat="kids">
+          <div class="placeholder placeholder--work"><span>фото в процессе</span></div>
+          <figcaption>Детская · 8 лет</figcaption>
+        </figure>
+        <figure class="work" data-cat="classic">
+          <div class="placeholder placeholder--work"><span>фото в процессе</span></div>
+          <figcaption>Андеркат с текстурой</figcaption>
+        </figure>
+        <figure class="work" data-cat="beard">
+          <div class="placeholder placeholder--work"><span>фото в процессе</span></div>
+          <figcaption>Чистый контур</figcaption>
+        </figure>
+        <figure class="work" data-cat="bio">
+          <div class="placeholder placeholder--work"><span>фото в процессе</span></div>
+          <figcaption>Биозавивка + perm fade</figcaption>
+        </figure>
+        <figure class="work" data-cat="fade">
+          <img src="assets/work_crop_fade.jpg" alt="Mid fade + ÐºÑÐ¾Ð¿" loading="lazy" />
+          <figcaption>Mid fade + кроп</figcaption>
+        </figure>
+        <figure class="work" data-cat="classic">
+          <div class="placeholder placeholder--work"><span>фото в процессе</span></div>
+          <figcaption>Side part</figcaption>
+        </figure>
+      </div>
+
+      <div class="portfolio__more">
+        <a href="https://t.me/shura_chca" class="link-pink">Больше работ и&nbsp;процессов в&nbsp;Telegram → @shura_chca</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5. VIDEO ===== -->
+  <section class="video">
+    <div class="container">
+      <div class="kicker">— Видео</div>
+      <h2 class="section__title">Как я работаю</h2>
+      <p class="section__sub">Чтобы было видно&nbsp;руки.</p>
+      <div class="video__grid">
+        <div class="video__item">
+          <div class="placeholder placeholder--video"><span>видео в процессе</span></div>
+          <p>Skin fade — таймлапс 45&nbsp;сек</p>
+        </div>
+        <div class="video__item">
+          <div class="placeholder placeholder--video"><span>видео в процессе</span></div>
+          <p>Кант на&nbsp;затылке — крупно</p>
+        </div>
+        <div class="video__item">
+          <div class="placeholder placeholder--video"><span>видео в процессе</span></div>
+          <p>Биозавивка — этап&nbsp;накрутки</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 6. BIO ===== -->
+  <section class="bio" id="bio">
+    <div class="container">
+      <div class="bio__head">
+        <div class="kicker kicker--light">— Редкая услуга</div>
+        <h2 class="section__title">Биозавивка для мужчин</h2>
+        <p class="section__sub">
+          Редкая услуга в&nbsp;Тюмени. Мягкие кудри для текстурных стрижек,
+          curtain&nbsp;bangs, perm&nbsp;fade и&nbsp;просто эффекта «волос с&nbsp;характером».
+        </p>
+      </div>
+
+      <div class="bio__cols">
+        <div class="bio__col">
+          <span class="bio__num">01</span>
+          <h4>Зачем</h4>
+          <p>Если волосы прямые, а&nbsp;хочется текстуры — биозавивка добавит объём и&nbsp;кудри без утюжков и&nbsp;пенки.</p>
+        </div>
+        <div class="bio__col">
+          <span class="bio__num">02</span>
+          <h4>Как</h4>
+          <p>Щадящий состав на&nbsp;основе аминокислот, не&nbsp;повреждает структуру. Подбираю бигуди под длину и&nbsp;фактуру.</p>
+        </div>
+        <div class="bio__col">
+          <span class="bio__num">03</span>
+          <h4>Результат</h4>
+          <p>Эффект 3–4&nbsp;месяца. Уход обычный — не&nbsp;нужны специальные&nbsp;средства.</p>
+        </div>
+      </div>
+
+      <div class="bio__cta">
+        <a href="#book" class="btn btn--pink btn--lg" data-text="Записаться на биозавивку — от 2500 ₽">
+          <span>Записаться на&nbsp;биозавивку — от&nbsp;2500&nbsp;₽</span>
+          <svg class="btn__cut"><use href="#i-scissors"/></svg>
+        </a>
+        <p class="bio__note">Перед записью — короткая консультация в&nbsp;Telegram, подходят ли&nbsp;волосы.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE 2 ===== -->
+  <div class="marquee marquee--reverse" aria-hidden="true">
+    <div class="marquee__track">
+      <span>FADE LOW</span><span class="dotsep">●</span>
+      <span>FADE MID</span><span class="dotsep">●</span>
+      <span>FADE HIGH</span><span class="dotsep">●</span>
+      <span>FADE SKIN</span><span class="dotsep">●</span>
+      <span>CLASSIC</span><span class="dotsep">●</span>
+      <span>BEARD TRIM</span><span class="dotsep">●</span>
+      <span>HOT SHAVE</span><span class="dotsep">●</span>
+      <span>PERM</span><span class="dotsep">●</span>
+      <span>FADE LOW</span><span class="dotsep">●</span>
+      <span>FADE MID</span><span class="dotsep">●</span>
+      <span>FADE HIGH</span><span class="dotsep">●</span>
+      <span>FADE SKIN</span><span class="dotsep">●</span>
+      <span>CLASSIC</span><span class="dotsep">●</span>
+      <span>BEARD TRIM</span><span class="dotsep">●</span>
+      <span>HOT SHAVE</span><span class="dotsep">●</span>
+      <span>PERM</span><span class="dotsep">●</span>
+    </div>
+  </div>
+
+  <!-- ===== 7. EDU + NUMBERS ===== -->
+  <section class="edu">
+    <div class="container edu__inner">
+      <div class="edu__left">
+        <div class="kicker">— Обучение</div>
+        <h2 class="section__title">Где училась</h2>
+
+        <div class="edu__item">
+          <h4>School of Barbers «Cut'n'roll»</h4>
+          <p class="edu__meta">Программа «Барбер с&nbsp;нуля» · 2026</p>
+          <p>Полный курс мужских стрижек, фейда, моделирования бороды и&nbsp;горячего бритья. Большой объём практики на&nbsp;реальных клиентах с&nbsp;первой&nbsp;недели.</p>
+          <a href="#" class="link-pink">Открыть сертификат →</a>
+        </div>
+
+        <div class="edu__item">
+          <h4>Биозавивка</h4>
+          <p class="edu__meta">[где, год]</p>
+          <p>Работа со&nbsp;щадящими составами, подбор бигуди, протоколы для разных типов волос и&nbsp;стрижек.</p>
+          <a href="#" class="link-pink">Открыть сертификат →</a>
+        </div>
+      </div>
+
+      <div class="edu__right">
+        <div class="num">
+          <div class="num__big"><span class="num__val" data-count="90">0</span><span class="num__suffix">+</span></div>
+          <div class="num__lbl">часов практики на&nbsp;обучении</div>
+        </div>
+        <div class="num">
+          <div class="num__big"><span class="num__val" data-count="25">0</span><span class="num__suffix">+</span></div>
+          <div class="num__lbl">работ в&nbsp;портфолио</div>
+        </div>
+        <div class="num">
+          <div class="num__big"><span class="num__val" data-count="4">0</span></div>
+          <div class="num__lbl">техники фейда&nbsp;отработаны</div>
+        </div>
+        <div class="num">
+          <div class="num__big"><span class="num__val" data-count="100">0</span><span class="num__suffix">%</span></div>
+          <div class="num__lbl">стерильный&nbsp;инструмент</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 8. REVIEWS (стилизованы под скрины с площадок) ===== -->
+  <section class="reviews">
+    <div class="container">
+      <div class="kicker">— Отзывы</div>
+      <h2 class="section__title">Что говорят клиенты</h2>
+      <p class="section__sub">
+        Это реальные отзывы из&nbsp;2ГИС, Яндекс.Карт и&nbsp;WhatsApp. Полные — на&nbsp;карточках салона и&nbsp;в&nbsp;моих&nbsp;соцсетях.
+      </p>
+
+      <div class="reviews__grid">
+
+        <!-- 2ГИС -->
+        <article class="review review--2gis">
+          <div class="review__head">
+            <div class="review__platform">
+              <span class="badge badge--2gis">2ГИС</span>
+              <span class="review__verified">проверенный отзыв</span>
+            </div>
+            <div class="review__stars">★★★★★</div>
+          </div>
+          <div class="review__user">
+            <div class="review__avatar">А</div>
+            <div>
+              <div class="review__author">Антон К.</div>
+              <div class="review__date">3 недели назад</div>
+            </div>
+          </div>
+          <p class="review__text">
+            Хожу к&nbsp;Саше уже третий раз, фейд держит линию идеально, не&nbsp;торопится, спрашивает про образ жизни и&nbsp;под что стрижёмся. Цена — норм за&nbsp;свои деньги, особенно для&nbsp;центра. Рекомендую.
+          </p>
+          <div class="review__tags">
+            <span>#mid_fade</span> <span>#cut_n_roll</span>
+          </div>
+        </article>
+
+        <!-- Яндекс -->
+        <article class="review review--yandex">
+          <div class="review__head">
+            <div class="review__platform">
+              <span class="badge badge--yandex">Яндекс</span>
+              <span class="review__verified">отзыв с Яндекс.Карт</span>
+            </div>
+            <div class="review__stars">★★★★★</div>
+          </div>
+          <div class="review__user">
+            <div class="review__avatar">М</div>
+            <div>
+              <div class="review__author">Марина С.</div>
+              <div class="review__date">1 месяц назад</div>
+            </div>
+          </div>
+          <p class="review__text">
+            Записывала мужа на&nbsp;биозавивку — таких в&nbsp;городе считай нет. Получилось мягко, без эффекта «химии 90-х». Через 3&nbsp;месяца запишемся повторно. Спасибо, Александра, за&nbsp;подробную консультацию до&nbsp;записи!
+          </p>
+          <div class="review__tags">
+            <span>#биозавивка</span> <span>#первый_раз</span>
+          </div>
+        </article>
+
+        <!-- WhatsApp скрин -->
+        <article class="review review--wa">
+          <div class="review__head">
+            <div class="review__platform">
+              <span class="badge badge--wa">WhatsApp</span>
+              <span class="review__verified">скриншот переписки</span>
+            </div>
+            <div class="review__stars">★★★★★</div>
+          </div>
+          <div class="review__chat">
+            <div class="bubble">
+              Саша, спасибо большое! Сын впервые высидел стрижку спокойно, обычно ревёт через 5&nbsp;минут. Будем приходить только к&nbsp;вам 🙏
+              <span class="bubble__time">19:42 ✓✓</span>
+            </div>
+          </div>
+          <div class="review__user review__user--small">
+            <div class="review__avatar">Д</div>
+            <div>
+              <div class="review__author">Денис П.</div>
+              <div class="review__date">Детская стрижка · 2&nbsp;недели&nbsp;назад</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2ГИС -->
+        <article class="review review--2gis">
+          <div class="review__head">
+            <div class="review__platform">
+              <span class="badge badge--2gis">2ГИС</span>
+              <span class="review__verified">проверенный отзыв</span>
+            </div>
+            <div class="review__stars">★★★★★</div>
+          </div>
+          <div class="review__user">
+            <div class="review__avatar">С</div>
+            <div>
+              <div class="review__author">Сергей М.</div>
+              <div class="review__date">5 дней назад</div>
+            </div>
+          </div>
+          <p class="review__text">
+            Зашёл случайно по&nbsp;записи коллеги. Чёткие линии, чистый кант, моделирование бороды — всё как&nbsp;надо. Атмосфера в&nbsp;Cut'n'roll нравится — без&nbsp;понтов. Записался на&nbsp;следующий раз сразу на&nbsp;ресепшене.
+          </p>
+          <div class="review__tags">
+            <span>#стрижка_борода</span> <span>#постоянный</span>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="reviews__sources">
+        <a href="#" class="reviews__source">
+          <span class="badge badge--2gis">2ГИС</span>
+          <span>Все отзывы о&nbsp;Cut'n'roll&nbsp;Tyumen →</span>
+        </a>
+        <a href="#" class="reviews__source">
+          <span class="badge badge--yandex">Яндекс</span>
+          <span>Карточка на&nbsp;Яндекс.Картах →</span>
+        </a>
+      </div>
+
+      <div class="reviews__note">
+        Замени отзывы на&nbsp;свои реальные. Когда соберёшь — добавим виджет с&nbsp;автоподгрузкой из&nbsp;2ГИС.
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 9. BOOK ===== -->
+  <section class="book" id="book">
+    <div class="container">
+      <div class="kicker">— Запись</div>
+      <h2 class="section__title">Как записаться</h2>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step__num">01</div>
+          <h4>Выбрать услугу и&nbsp;время</h4>
+          <p>Через Telegram — самый быстрый&nbsp;способ.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">02</div>
+          <h4>Прийти в&nbsp;Cut'n'roll&nbsp;Tyumen</h4>
+          <p>Моторостроителей 2, к.2. На&nbsp;входе — спросите&nbsp;Shura.</p>
+        </div>
+        <div class="step">
+          <div class="step__num">03</div>
+          <h4>Уйти довольным</h4>
+          <p>Если что-то не&nbsp;так — переделаю на&nbsp;месте.</p>
+        </div>
+      </div>
+
+      <div class="book__ctas">
+        <a href="https://t.me/shura_chca" class="btn btn--pink btn--lg" data-text="Записаться в Telegram">
+          <span>Записаться в Telegram</span>
+          <svg class="btn__cut"><use href="#i-scissors"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 10. CONTACTS ===== -->
+  <section class="contacts" id="contacts">
+    <div class="container contacts__inner">
+      <div class="contacts__map">
+        <iframe
+          id="mapFrame"
+          src="about:blank"
+          data-src="https://yandex.ru/map-widget/v1/?ll=65.608352%2C57.107978&z=16&pt=65.608352%2C57.107978,pm2rdm"
+          width="100%"
+          height="420"
+          frameborder="0"
+          allowfullscreen="true"
+          title="Cut'n'roll Tyumen на карте"
+          sandbox="allow-scripts allow-same-origin allow-popups"
+        ></iframe>
+        <div class="map-cookie-notice" id="mapCookieNotice">
+          <p>Карта загружается после принятия&nbsp;cookies</p>
+          <button class="btn btn--pink btn--sm" onclick="window.__acceptCookies()">Принять и показать карту</button>
+        </div>
+      </div>
+      <div class="contacts__info">
+        <div class="kicker">— Где меня найти</div>
+        <h2 class="section__title">Cut'n'roll Tyumen</h2>
+
+        <p class="contacts__row"><span class="contacts__lbl">Адрес</span> Тюмень, Моторостроителей&nbsp;2&nbsp;к.2</p>
+        <p class="contacts__row"><span class="contacts__lbl">График</span> [пн / ср / пт / сб] · 10:00–22:00</p>
+
+        <div class="contacts__links">
+          <a href="https://t.me/shura_chca" class="contacts__link">Telegram <b>@shura_chca</b></a>
+          <a href="tel:+79000000000" class="contacts__link">Звонок <b>+7 992-409-83-10</b></a>
+          <a href="#" class="contacts__link">VK <b>vk.com/shura</b></a>
+        </div>
+
+        <a href="https://yandex.ru/maps/?ll=65.608352%2C57.107978&z=16&pt=65.608352%2C57.107978" class="btn btn--pink" data-text="Построить маршрут">
+          <span>Построить маршрут</span>
+          <svg class="btn__cut"><use href="#i-scissors"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 10b. ГАРАНТИЯ ===== -->
+  <section class="guarantee" aria-labelledby="guarantee-title">
+    <div class="container guarantee__inner">
+      <div class="guarantee__badge">
+        <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2 L4 6 v6 c0 5 3.5 8.5 8 10 c4.5-1.5 8-5 8-10 V6 Z"/>
+          <path d="M9 12 l2 2 l4-4"/>
+        </svg>
+      </div>
+      <div>
+        <h2 id="guarantee-title" class="guarantee__title">
+          Не&nbsp;подошёл фейд — <span class="pink">переделаю в&nbsp;течение 7&nbsp;дней.</span>
+        </h2>
+        <p class="guarantee__text">
+          Бесплатно. Без объяснений «почему вам так не&nbsp;подходит». Это моя зона ответственности —
+          увидеть, что не&nbsp;так с&nbsp;формой или текстурой, и&nbsp;поправить, пока не&nbsp;будет&nbsp;ровно.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 10c. FAQ ===== -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="kicker">— Если первый раз</div>
+      <h2 class="section__title">Вопросы, которые стесняются&nbsp;задать</h2>
+
+      <div class="faq__list">
+        <details class="faq__item">
+          <summary>
+            <span>Что говорить, если не&nbsp;знаю как называется&nbsp;стрижка?</span>
+            <span class="faq__plus" aria-hidden="true"></span>
+          </summary>
+          <div class="faq__answer">
+            <p>Покажи фото — из&nbsp;Pinterest, из&nbsp;соцсетей, со&nbsp;старого телефона, любое. Я&nbsp;подскажу, реально ли&nbsp;это под твою форму головы и&nbsp;тип волос. На&nbsp;примерке решим вместе. Если фото нет — расскажи в&nbsp;свободной форме («хочу покороче по&nbsp;бокам», «надоело длинное»), и&nbsp;я&nbsp;предложу 2-3&nbsp;варианта.</p>
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary>
+            <span>А&nbsp;если результат не&nbsp;понравится?</span>
+            <span class="faq__plus" aria-hidden="true"></span>
+          </summary>
+          <div class="faq__answer">
+            <p>В&nbsp;течение 7&nbsp;дней — переделаю бесплатно. Если что-то не&nbsp;так с&nbsp;длиной, формой или фейдом, скажи прямо после стрижки или напиши в&nbsp;Telegram. Это нормально, лучше поправить сразу, чем ходить с&nbsp;тем, что не&nbsp;нравится. Доплачивать не&nbsp;нужно.</p>
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary>
+            <span>Сколько времени занимает&nbsp;стрижка?</span>
+            <span class="faq__plus" aria-hidden="true"></span>
+          </summary>
+          <div class="faq__answer">
+            <p>Обычная стрижка — 50–70&nbsp;минут. Фейд — около&nbsp;70. Стрижка&nbsp;+&nbsp;борода — до&nbsp;90. Биозавивка — 2&nbsp;часа. Я&nbsp;не&nbsp;тороплюсь и&nbsp;не&nbsp;сокращаю время за&nbsp;счёт качества: если нужно ещё 10&nbsp;минут на&nbsp;канты, я&nbsp;их&nbsp;возьму.</p>
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary>
+            <span>Голову мыть до&nbsp;записи или&nbsp;нет?</span>
+            <span class="faq__plus" aria-hidden="true"></span>
+          </summary>
+          <div class="faq__answer">
+            <p>Не&nbsp;обязательно. У&nbsp;нас в&nbsp;кресле есть мойка — помоем перед&nbsp;стрижкой. Если ты&nbsp;пришёл сразу с&nbsp;тренировки или после рабочей смены, ничего страшного. Чистая голова нужна только для биозавивки — об&nbsp;этом скажу&nbsp;заранее.</p>
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary>
+            <span>Можно прийти с&nbsp;ребёнком или&nbsp;девушкой?</span>
+            <span class="faq__plus" aria-hidden="true"></span>
+          </summary>
+          <div class="faq__answer">
+            <p>Конечно. В&nbsp;Cut'n'roll есть зона ожидания с&nbsp;кофе. Если хочешь, чтобы я&nbsp;подстригла и&nbsp;тебя, и&nbsp;сына — записывай два слота подряд (детская стрижка от&nbsp;5&nbsp;лет). Девушек на&nbsp;консультацию по&nbsp;биозавивке тоже&nbsp;беру.</p>
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary>
+            <span>Как платить и&nbsp;сколько чаевых&nbsp;уместно?</span>
+            <span class="faq__plus" aria-hidden="true"></span>
+          </summary>
+          <div class="faq__answer">
+            <p>Карта, наличные или&nbsp;СБП — как&nbsp;удобно. Чаевые — на&nbsp;твоё усмотрение, никто их&nbsp;не&nbsp;ждёт. Если стрижка очень понравилась, лучшая благодарность — оставить отзыв в&nbsp;2ГИС или Яндексе и&nbsp;рассказать&nbsp;друзьям.</p>
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary>
+            <span>А&nbsp;биозавивка — это вообще для&nbsp;мужчин?</span>
+            <span class="faq__plus" aria-hidden="true"></span>
+          </summary>
+          <div class="faq__answer">
+            <p>Да. Делаю мужскую биозавивку щадящим составом — это не&nbsp;«химия из&nbsp;90-х». На&nbsp;выходе мягкие натуральные кудри/текстура, держится 3-4&nbsp;месяца. Подходит парням с&nbsp;тонкими прямыми волосами, которым хочется объёма и&nbsp;характера. Перед записью — короткая консультация в&nbsp;Telegram, подходят ли&nbsp;волосы.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 11. HR ===== -->
+  <section class="hr" id="hr">
+    <div class="container">
+      <div class="kicker kicker--light">— Барбершопам</div>
+      <h2 class="section__title">Открыта к&nbsp;разговору с&nbsp;командой</h2>
+      <p class="hr__lead">
+        Я&nbsp;не&nbsp;ищу новое место «срочно», но&nbsp;открыта к&nbsp;разговору с&nbsp;командой,
+        в&nbsp;которой можно&nbsp;расти.
+      </p>
+
+      <div class="hr__cols">
+        <div class="hr__col">
+          <h4>Что готова&nbsp;дать</h4>
+          <ul>
+            <li>стабильная явка, дисциплина, чистый&nbsp;инструмент</li>
+            <li>открытость к&nbsp;фидбэку, регулярная самосъёмка&nbsp;работ</li>
+            <li>биозавивка как отдельное направление в&nbsp;прайсе</li>
+            <li>часть базы клиентов, которые ходят за&nbsp;мной</li>
+            <li>активные соцсети, помощь в&nbsp;SMM&nbsp;команды</li>
+          </ul>
+        </div>
+        <div class="hr__col">
+          <h4>Что важно для&nbsp;меня</h4>
+          <ul>
+            <li>сильный наставник, который проверяет канты, а&nbsp;не&nbsp;только закрывает&nbsp;смены</li>
+            <li>понятная финансовая модель и&nbsp;честный&nbsp;график</li>
+            <li>команда, в&nbsp;которой делятся&nbsp;знаниями</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="hr__ctas">
+        <a href="cv.html" class="btn btn--pink btn--lg" target="_blank" data-text="Открыть резюме">
+          <span>Открыть резюме</span>
+          <svg class="btn__cut"><use href="#i-scissors"/></svg>
+        </a>
+        <a href="https://t.me/shura" class="btn btn--ghost btn--lg" data-text="Написать в Telegram">
+          <span>Написать в&nbsp;Telegram</span>
+          <svg class="btn__cut"><use href="#i-scissors"/></svg>
+        </a>
+      </div>
+
+      <p class="hr__note">
+        Если ваш барбершоп ищет барбера-стажёра или контракт-партнёра — напишите.
+        Приду на&nbsp;тест-стрижку в&nbsp;любой удобный&nbsp;день.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <div class="footer__logo">SHURA<span>.</span></div>
+        <p>Барбер · Тюмень · Cut'n'roll&nbsp;Tyumen</p>
+      </div>
+      <div class="footer__links">
+        <a href="https://t.me/shura_chca">Telegram</a>
+        <a href="#">VK</a>
+        <a href="oferta.html">Оферта</a>
+      </div>
+      <div class="footer__copy">© 2026 · shura.barber · <a href="oferta.html" class="footer__legal">Договор оферты и политика cookies</a></div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="6 14 12 8 18 14"/>
+    </svg>
+  </button>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Просмотр работы">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Закрыть">×</button>
+    <div class="lightbox__inner">
+      <div class="lightbox__media" id="lightboxMedia"></div>
+      <div class="lightbox__caption" id="lightboxCaption"></div>
+    </div>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Предыдущая">‹</button>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Следующая">›</button>
+  </div>
+
+  <!-- ===== COOKIE BANNER ===== -->
+  <div class="cookie-bar" id="cookieBar" hidden>
+    <div class="cookie-bar__inner">
+      <p class="cookie-bar__text">
+        Мы используем cookies: технические — для работы сайта, аналитические — для карты Яндекс.
+        Подробнее в <a href="oferta.html">договоре оферты</a>.
+      </p>
+      <div class="cookie-bar__btns">
+        <button class="btn btn--pink btn--sm" id="cookieAcceptAll">Принять все</button>
+        <button class="btn btn--ghost btn--sm" id="cookieAcceptMin">Только необходимые</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

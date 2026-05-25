@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Договор оферты и политика cookies · Shura Barber</title>
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230F0F0F'/><text x='16' y='23' font-family='Arial' font-size='20' font-weight='800' fill='%23FF2D87' text-anchor='middle'>S</text></svg>" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --pink: #FF2D87;
+      --bg: #0F0F0F;
+      --surface: #161616;
+      --border: #222;
+      --text: #E8E8E8;
+      --muted: #777;
+      --font: 'Manrope', sans-serif;
+      --mono: 'JetBrains Mono', monospace;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 16px;
+      line-height: 1.75;
+    }
+
+    .page-header {
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+    }
+    .page-header__inner {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .page-header__logo {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -.02em;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .page-header__logo span { color: var(--pink); }
+    .page-header__back {
+      font-size: 13px;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color .2s;
+    }
+    .page-header__back:hover { color: var(--pink); }
+
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    .doc-title {
+      font-size: clamp(24px, 5vw, 38px);
+      font-weight: 800;
+      letter-spacing: -.02em;
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+    .doc-meta {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+    .doc-meta span { color: var(--pink); }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px 28px;
+      margin-bottom: 48px;
+    }
+    .toc__title {
+      font-size: 11px;
+      font-family: var(--mono);
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .toc ol {
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .toc a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 14px;
+      opacity: .8;
+      transition: opacity .2s, color .2s;
+    }
+    .toc a:hover { opacity: 1; color: var(--pink); }
+
+    .doc-section {
+      margin-bottom: 48px;
+      scroll-margin-top: 24px;
+    }
+    .doc-section h2 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 18px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+    .doc-section h2 .num {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--pink);
+      font-weight: 400;
+    }
+    .doc-section p {
+      color: rgba(232,232,232,.85);
+      margin-bottom: 14px;
+    }
+    .doc-section p:last-child { margin-bottom: 0; }
+    .doc-section ul, .doc-section ol {
+      padding-left: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      color: rgba(232,232,232,.85);
+      margin-bottom: 14px;
+    }
+    .doc-section strong { color: var(--text); font-weight: 600; }
+
+    .price-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 15px;
+    }
+    .price-table th {
+      text-align: left;
+      font-size: 11px;
+      font-family: var(--mono);
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      color: var(--muted);
+      padding: 8px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .price-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #1a1a1a;
+      color: rgba(232,232,232,.85);
+    }
+    .price-table tr:last-child td { border-bottom: none; }
+    .price-table td:last-child {
+      text-align: right;
+      font-family: var(--mono);
+      color: var(--pink);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .cookie-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin: 16px 0;
+    }
+    .cookie-table th {
+      text-align: left;
+      font-size: 11px;
+      font-family: var(--mono);
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      color: var(--muted);
+      padding: 8px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .cookie-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #1a1a1a;
+      color: rgba(232,232,232,.85);
+      vertical-align: top;
+    }
+    .cookie-table tr:last-child td { border-bottom: none; }
+
+    .highlight {
+      background: var(--surface);
+      border-left: 3px solid var(--pink);
+      border-radius: 0 6px 6px 0;
+      padding: 16px 20px;
+      margin: 20px 0;
+      font-size: 15px;
+      color: rgba(232,232,232,.85);
+    }
+
+    .contacts-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px 28px;
+      display: grid;
+      gap: 10px;
+    }
+    .contacts-block__row {
+      display: flex;
+      gap: 16px;
+      font-size: 14px;
+    }
+    .contacts-block__lbl {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      min-width: 80px;
+      padding-top: 2px;
+    }
+    .contacts-block a { color: var(--pink); text-decoration: none; }
+    .contacts-block a:hover { text-decoration: underline; }
+
+    .page-footer {
+      border-top: 1px solid var(--border);
+      padding: 24px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .page-footer a { color: var(--pink); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <header class="page-header">
+    <div class="page-header__inner">
+      <a href="index.html" class="page-header__logo">SHURA<span>.</span></a>
+      <a href="index.html" class="page-header__back">← Вернуться на сайт</a>
+    </div>
+  </header>
+
+  <main>
+
+    <h1 class="doc-title">Договор публичной оферты<br/>и политика cookies</h1>
+    <p class="doc-meta">Дата размещения: <span>06 мая 2026&nbsp;г.</span> &nbsp;·&nbsp; г. Тюмень</p>
+
+    <nav class="toc" aria-label="Содержание">
+      <div class="toc__title">Содержание</div>
+      <ol>
+        <li><a href="#s1">Общие положения</a></li>
+        <li><a href="#s2">Акцепт оферты</a></li>
+        <li><a href="#s3">Предмет договора и перечень услуг</a></li>
+        <li><a href="#s4">Место и порядок оказания услуг</a></li>
+        <li><a href="#s5">Стоимость и оплата</a></li>
+        <li><a href="#s6">Права и обязанности сторон</a></li>
+        <li><a href="#s7">Гарантии качества</a></li>
+        <li><a href="#s8">Отмена и перенос записи</a></li>
+        <li><a href="#s9">Персональные данные</a></li>
+        <li><a href="#s10">Политика использования cookies</a></li>
+        <li><a href="#s11">Ответственность сторон</a></li>
+        <li><a href="#s12">Реквизиты и контакты</a></li>
+      </ol>
+    </nav>
+
+    <section class="doc-section" id="s1">
+      <h2><span class="num">01</span> Общие положения</h2>
+      <p>Настоящий документ является публичной офертой физического лица — барбера Александры (далее — <strong>Исполнитель</strong>) — и адресован любому физическому лицу (далее — <strong>Заказчик</strong>), желающему воспользоваться парикмахерскими услугами, оказываемыми Исполнителем.</p>
+      <p>Оферта размещена на сайте и является официальным предложением заключить договор на условиях, изложенных ниже. Публичная оферта действует бессрочно до момента её отзыва или замены новой редакцией.</p>
+    </section>
+
+    <section class="doc-section" id="s2">
+      <h2><span class="num">02</span> Акцепт оферты</h2>
+      <p>Акцептом (принятием) настоящей оферты считается любое из следующих действий Заказчика:</p>
+      <ul>
+        <li>запись на услугу через Telegram, по телефону или иным способом;</li>
+        <li>явка в барбершоп Cut'n'roll&nbsp;Tyumen в согласованное время;</li>
+        <li>внесение оплаты за услугу.</li>
+      </ul>
+      <p>С момента акцепта настоящая оферта приобретает силу договора, заключённого между Исполнителем и Заказчиком.</p>
+    </section>
+
+    <section class="doc-section" id="s3">
+      <h2><span class="num">03</span> Предмет договора и перечень услуг</h2>
+      <p>Исполнитель обязуется оказать Заказчику парикмахерские услуги надлежащего качества, а Заказчик — оплатить их в соответствии с действующим прайсом.</p>
+
+      <table class="price-table">
+        <thead>
+          <tr>
+            <th>Услуга</th>
+            <th>Время</th>
+            <th>Цена</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Мужская стрижка</td><td>~60&nbsp;мин</td><td>от&nbsp;800&nbsp;₽</td></tr>
+          <tr><td>Фейд (low / mid / high / skin)</td><td>~70&nbsp;мин</td><td>от&nbsp;900&nbsp;₽</td></tr>
+          <tr><td>Стрижка + борода (комбо)</td><td>~90&nbsp;мин</td><td>от&nbsp;1&nbsp;300&nbsp;₽</td></tr>
+          <tr><td>Моделирование бороды</td><td>~30&nbsp;мин</td><td>от&nbsp;500&nbsp;₽</td></tr>
+          <tr><td>Горячее бритьё</td><td>~45&nbsp;мин</td><td>от&nbsp;900&nbsp;₽</td></tr>
+          <tr><td>Биозавивка</td><td>~120&nbsp;мин</td><td>от&nbsp;2&nbsp;500&nbsp;₽</td></tr>
+          <tr><td>Детская стрижка (от 5 лет)</td><td>~40&nbsp;мин</td><td>от&nbsp;600&nbsp;₽</td></tr>
+          <tr><td>Камуфляж седины</td><td>~30&nbsp;мин</td><td>от&nbsp;700&nbsp;₽</td></tr>
+        </tbody>
+      </table>
+
+      <p>Окончательная стоимость конкретной услуги зависит от сложности работы и определяется Исполнителем до начала процедуры.</p>
+    </section>
+
+    <section class="doc-section" id="s4">
+      <h2><span class="num">04</span> Место и порядок оказания услуг</h2>
+      <p>Услуги оказываются в барбершопе <strong>Cut'n'roll&nbsp;Tyumen</strong> по адресу: г.&nbsp;Тюмень, ул.&nbsp;Моторостроителей,&nbsp;2,&nbsp;к.&nbsp;2.</p>
+      <p>Запись осуществляется в мессенджере Telegram (<a href="https://t.me/shura_chca" style="color:var(--pink)">@shura_chca</a>) или по телефону. Услуга оказывается строго в согласованное время. Опоздание Заказчика более чем на 15 минут без предупреждения может повлечь отмену записи.</p>
+      <p>Для биозавивки обязательна предварительная консультация в Telegram — Исполнитель оценивает тип и состояние волос. При наличии противопоказаний (кожные заболевания, повреждения кожи головы, химическая обработка в течение последних 4 недель) Исполнитель вправе отказать в процедуре без взимания платы.</p>
+    </section>
+
+    <section class="doc-section" id="s5">
+      <h2><span class="num">05</span> Стоимость и оплата</h2>
+      <p>Оплата производится после выполнения услуги. Допустимые способы:</p>
+      <ul>
+        <li>наличные денежные средства;</li>
+        <li>банковская карта (терминал барбершопа);</li>
+        <li>СБП (Система быстрых платежей).</li>
+      </ul>
+      <p>Предоплата не требуется. Чаевые остаются на усмотрение Заказчика и не являются обязательными. Цены, указанные в разделе 3, являются стартовыми; итоговая сумма согласовывается устно до начала работы.</p>
+    </section>
+
+    <section class="doc-section" id="s6">
+      <h2><span class="num">06</span> Права и обязанности сторон</h2>
+      <p><strong>Исполнитель обязуется:</strong></p>
+      <ul>
+        <li>оказывать услуги профессионально, в согласованное время;</li>
+        <li>использовать стерилизованный инструмент и одноразовые расходные материалы;</li>
+        <li>предварительно согласовывать результат с Заказчиком (обсуждение формы, длины, фейда);</li>
+        <li>информировать о стоимости до начала работы;</li>
+        <li>соблюдать конфиденциальность персональных данных Заказчика.</li>
+      </ul>
+      <p><strong>Заказчик обязуется:</strong></p>
+      <ul>
+        <li>являться на запись в согласованное время;</li>
+        <li>сообщать об аллергических реакциях, кожных заболеваниях или иных противопоказаниях;</li>
+        <li>производить оплату в полном объёме после выполнения услуги.</li>
+      </ul>
+    </section>
+
+    <section class="doc-section" id="s7">
+      <h2><span class="num">07</span> Гарантии качества</h2>
+      <div class="highlight">
+        Если результат стрижки не соответствует тому, что было согласовано — Исполнитель бесплатно исправит работу в течение <strong>7 календарных дней</strong> с момента оказания услуги.
+      </div>
+      <p>Для этого достаточно написать в Telegram с описанием замечаний. Гарантия не распространяется на изменение пожеланий Заказчика после завершения процедуры (например, желание сделать короче, чем было согласовано).</p>
+    </section>
+
+    <section class="doc-section" id="s8">
+      <h2><span class="num">08</span> Отмена и перенос записи</h2>
+      <p>Заказчик вправе отменить или перенести запись, уведомив Исполнителя <strong>не менее чем за 2 часа</strong> до назначенного времени. Уведомление направляется в Telegram.</p>
+      <p>При отмене менее чем за 2 часа или неявке без предупреждения Исполнитель вправе отдать предпочтение другим Заказчикам при следующей записи.</p>
+    </section>
+
+    <section class="doc-section" id="s9">
+      <h2><span class="num">09</span> Персональные данные</h2>
+      <p>При записи Заказчик сообщает имя и контактные данные (номер телефона или Telegram-аккаунт). Эти данные используются исключительно для организации записи и не передаются третьим лицам.</p>
+      <p>Обработка данных осуществляется в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных».</p>
+      <p>Заказчик вправе в любое время потребовать удаления своих данных — для этого следует написать в Telegram.</p>
+    </section>
+
+    <section class="doc-section" id="s10">
+      <h2><span class="num">10</span> Политика использования cookies</h2>
+      <p>Сайт <strong>shura.barber</strong> использует файлы cookie — небольшие текстовые файлы, которые сохраняются в вашем браузере при посещении сайта.</p>
+
+      <table class="cookie-table">
+        <thead>
+          <tr>
+            <th>Тип</th>
+            <th>Назначение</th>
+            <th>Источник</th>
+            <th>Срок</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Технические</strong></td>
+            <td>Хранение настроек (например, согласия на cookies)</td>
+            <td>localStorage, домен сайта</td>
+            <td>Постоянно</td>
+          </tr>
+          <tr>
+            <td><strong>Аналитические / карта</strong></td>
+            <td>Отображение интерактивной карты Яндекс. Яндекс может собирать данные о посещении.</td>
+            <td>yandex.ru</td>
+            <td>Определяется Яндексом</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p><strong>Управление cookies.</strong> При первом посещении сайта вы увидите баннер с выбором:</p>
+      <ul>
+        <li><strong>«Принять все»</strong> — включает карту и аналитические cookies Яндекса.</li>
+        <li><strong>«Только необходимые»</strong> — карта не загружается, аналитические cookies не устанавливаются.</li>
+      </ul>
+      <p>Вы можете изменить своё решение, очистив данные сайта в настройках браузера (раздел «Cookies и данные сайтов»). Технические cookies (localStorage) необходимы для работы сайта и не могут быть отключены.</p>
+    </section>
+
+    <section class="doc-section" id="s11">
+      <h2><span class="num">11</span> Ответственность сторон</h2>
+      <p>Исполнитель не несёт ответственности за результат, если Заказчик скрыл информацию о противопоказаниях, состоянии волос или кожи, существенную для выполнения услуги.</p>
+      <p>Стороны освобождаются от ответственности при наступлении обстоятельств непреодолимой силы (форс-мажор).</p>
+    </section>
+
+    <section class="doc-section" id="s12">
+      <h2><span class="num">12</span> Реквизиты и контакты</h2>
+      <div class="contacts-block">
+        <div class="contacts-block__row">
+          <span class="contacts-block__lbl">Исполнитель</span>
+          <span>Александра («Shura»), барбер</span>
+        </div>
+        <div class="contacts-block__row">
+          <span class="contacts-block__lbl">Адрес</span>
+          <span>г. Тюмень, ул. Моторостроителей, 2, к. 2<br/>Cut'n'roll&nbsp;Tyumen</span>
+        </div>
+        <div class="contacts-block__row">
+          <span class="contacts-block__lbl">Telegram</span>
+          <a href="https://t.me/shura_chca">@shura_chca</a>
+        </div>
+        <div class="contacts-block__row">
+          <span class="contacts-block__lbl">Телефон</span>
+          <a href="tel:+79924098310">+7&nbsp;992-409-83-10</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="page-footer">
+    © 2026 · Shura Barber · <a href="index.html">Вернуться на главную</a>
+  </footer>
+
+</body>
+</html>

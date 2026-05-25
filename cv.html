@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shura — резюме · Барбер · Тюмень</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0F0F0F;
+      --bg-2: #1A1A1A;
+      --line: #2A2A2A;
+      --pink: #FF2D87;
+      --muted: #8A8A8A;
+      --mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: #fff;
+      font-family: 'Manrope', system-ui, sans-serif;
+      padding: 40px 20px;
+    }
+    .cv {
+      max-width: 800px;
+      margin: 0 auto;
+      background: var(--bg-2);
+      border: 1px solid var(--line);
+      padding: 60px;
+    }
+    .cv__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-bottom: 28px;
+      border-bottom: 2px solid var(--pink);
+      margin-bottom: 36px;
+    }
+    .cv__name {
+      font-size: 56px;
+      font-weight: 800;
+      letter-spacing: -.04em;
+      line-height: 1;
+    }
+    .cv__name span { color: var(--pink); }
+    .cv__role {
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+    .cv__contacts {
+      text-align: right;
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: .04em;
+      color: #cfcfcf;
+      line-height: 1.8;
+    }
+    .cv__contacts a { color: #fff; text-decoration: none; }
+    .cv__grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 40px;
+    }
+    .cv__col h3 {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: .25em;
+      text-transform: uppercase;
+      color: var(--pink);
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+    .cv__block { margin-bottom: 28px; }
+    .cv__block h4 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .cv__meta {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .cv__block p {
+      font-size: 14px;
+      line-height: 1.55;
+      color: #cfcfcf;
+    }
+    .cv__skills li {
+      list-style: none;
+      padding: 8px 0 8px 18px;
+      position: relative;
+      font-size: 14px;
+      color: #cfcfcf;
+      border-bottom: 1px solid var(--line);
+    }
+    .cv__skills li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--pink);
+    }
+    .cv__skills li:last-child { border-bottom: 0; }
+    .cv__intro p {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #e0e0e0;
+      margin-bottom: 14px;
+    }
+    .cv__intro b { color: #fff; }
+    .cv__seek {
+      margin-top: 24px;
+      padding: 18px 22px;
+      background: rgba(255, 45, 135, .08);
+      border-left: 3px solid var(--pink);
+    }
+    .cv__seek h4 {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--pink);
+      margin-bottom: 8px;
+    }
+    .cv__seek p { font-size: 14px; color: #e0e0e0; line-height: 1.5; }
+    .cv__url {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: .1em;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+    }
+    .cv__url b { color: var(--pink); }
+
+    @media print {
+      body { padding: 0; background: #fff; color: #000; }
+      .cv { background: #fff; border: 0; padding: 30px; max-width: 100%; }
+      .cv__name { color: #000; }
+      .cv__name span { color: var(--pink); }
+      .cv__intro p, .cv__skills li, .cv__block p, .cv__seek p { color: #333; }
+      .cv__seek { background: rgba(255, 45, 135, .08); }
+    }
+    @media (max-width: 700px) {
+      .cv { padding: 32px; }
+      .cv__head { flex-direction: column; gap: 18px; align-items: flex-start; }
+      .cv__contacts { text-align: left; }
+      .cv__grid { grid-template-columns: 1fr; gap: 28px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cv">
+
+    <div class="cv__head">
+      <div>
+        <div class="cv__name">SHURA<span>.</span></div>
+        <div class="cv__role">Барбер · Тюмень</div>
+      </div>
+      <div class="cv__contacts">
+        <div><a href="https://t.me/shura">t.me/shura</a></div>
+        <div><a href="https://wa.me/79000000000">+7 900 000-00-00</a></div>
+        <div><a href="mailto:hello@shura.barber">hello@shura.barber</a></div>
+        <div>shura.barber</div>
+      </div>
+    </div>
+
+    <div class="cv__grid">
+
+      <div class="cv__col">
+
+        <div class="cv__block">
+          <h3>Образование</h3>
+          <h4>School of Barbers «Cut'n'roll»</h4>
+          <div class="cv__meta">Программа «Барбер с&nbsp;нуля» · [год]</div>
+          <p>90+&nbsp;часов практики на&nbsp;реальных клиентах. Полный курс мужских стрижек, фейда, моделирования бороды и&nbsp;горячего&nbsp;бритья.</p>
+        </div>
+
+        <div class="cv__block">
+          <h4>Биозавивка</h4>
+          <div class="cv__meta">Курс · [где, год]</div>
+          <p>Работа со&nbsp;щадящими составами, подбор бигуди, протоколы для разных типов волос и&nbsp;стрижек.</p>
+        </div>
+
+        <div class="cv__block">
+          <h3>Навыки</h3>
+          <ul class="cv__skills">
+            <li>Мужская стрижка (ножницы&nbsp;/&nbsp;машинка)</li>
+            <li>Фейд: low&nbsp;/&nbsp;mid&nbsp;/&nbsp;high&nbsp;/&nbsp;skin</li>
+            <li>Моделирование бороды</li>
+            <li>Горячее бритьё опасной&nbsp;бритвой</li>
+            <li>Биозавивка (мужская и&nbsp;универсальная)</li>
+            <li>Камуфляж седины</li>
+            <li>Детские стрижки от&nbsp;5&nbsp;лет</li>
+          </ul>
+        </div>
+
+        <div class="cv__block">
+          <h3>Инструмент</h3>
+          <p>[машинка — модель], [триммер —&nbsp;модель],<br/>[ножницы — бренд], [опасная&nbsp;бритва].<br/>Свой стерильный набор, регулярная&nbsp;заточка.</p>
+        </div>
+
+      </div>
+
+      <div class="cv__col cv__intro">
+
+        <h3>Кратко обо мне</h3>
+        <p>
+          Работаю в&nbsp;<b>Cut'n'roll&nbsp;Tyumen</b> после обучения в&nbsp;той&nbsp;же школе.
+          Параллельно открыта к&nbsp;предложениям из&nbsp;сильных команд, где можно
+          вырасти от&nbsp;барбера-стажёра до&nbsp;старшего барбера за&nbsp;1–2&nbsp;года.
+        </p>
+        <p>
+          Делаю упор на&nbsp;<b>чистые канты, ровные переходы фейда</b> и&nbsp;аккуратность.
+          Отдельное направление — <b>мужская биозавивка</b>: редкая услуга в&nbsp;Тюмени,
+          стабильно растущий спрос, готова развивать как направление в&nbsp;команде.
+        </p>
+        <p>
+          Стабильная явка, дисциплина, чистый инструмент. Активные соцсети
+          с&nbsp;регулярной самосъёмкой работ. Часть базы клиентов идёт за&nbsp;мной.
+        </p>
+
+        <div class="cv__seek">
+          <h4>Что ищу</h4>
+          <p>
+            Команду с&nbsp;сильным наставником, который проверяет канты,
+            а&nbsp;не&nbsp;только закрывает смены. Понятная финансовая модель, честный график,
+            возможность развивать биозавивку как услугу&nbsp;барбершопа.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="cv__url">
+      <span>Полное портфолио и&nbsp;видео&nbsp;процессов:</span>
+      <b>shura.barber</b>
+    </div>
+
+  </div>
+
+</body>
+</html>
